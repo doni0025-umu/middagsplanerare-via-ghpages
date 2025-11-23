@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Sesam tofu",
+    "ingredients": [
+      {"item": "broccoli färsk", "quantity": "1 st"},
+      {"item": "tofu", "quantity": "400 g"},
+      {"item": "sojasås", "quantity": "2 msk"},
+      {"item": "salladslök", "quantity": "1 st"},
+      {"item": "ris", "quantity": "till servering"}
+
+    ]
+  },
+
+  {
+    "name": "Icas linsgryta",
+    "ingredients": [
+      {"item": "röda linser (torkade)", "quantity": "2 dl"},
+      {"item": "kokosmjölk", "quantity": "400 ml"},
+      {"item": "gul curry", "quantity": "2 msk"},
+      {"item": "gul lök", "quantity": "1 st"},
+      {"item": "vitlöksklyfta", "quantity": "2 st"},
+      {"item": "ris", "quantity": "till servering"}
+    ]
+  },
+
+    {
+    "name": "Lasagne (Vegansk Matlåda s. 140)",
+    "ingredients": [
+      {"item": "blocksmör", "quantity": "80 g"},
+      {"item": "vetemjöl", "quantity": "4 msk"},
+      {"item": "växtdryck", "quantity": "7 dl"},
+      {"item": "grönsaksbuljongtärning", "quantity": "1 st"},
+      {"item": "näringsjäst", "quantity": "1 msk"},
+      {"item": "lasagneplattor", "quantity": "1 pkt"},
+      {"item": "vegofärs", "quantity": "750 g"},
+      {"item": "gul lök", "quantity": "1 st"},
+      {"item": "vitlöksklyfta", "quantity": "3 st"},
+      {"item": "tomatpuré", "quantity": "2 msk"},
+      {"item": "krossade tomater", "quantity": "500 g"},
+      {"item": "rött vin", "quantity": "1 dl"},
+      {"item": "balsamicovinäger", "quantity": "1 msk"},
+      {"item": "chiliflakes", "quantity": "1 tsk"},
+      {"item": "paprikapulver", "quantity": "1 tsk"},
+      {"item": "oregano torkad", "quantity": "1 msk"},
+      {"item": "socker", "quantity": "1 msk"},
+      {"item": "basilika färsk", "quantity": "0.5 kruka"}
+    ]
+  }
+
+]
