@@ -1,0 +1,59 @@
+<!doctype html>
+
+<nav>
+  <ul>
+      <li><a href="/">Homepage</a>
+  </ul>
+</nav>
+
+<style>
+    /* Give tables borders */
+    table, th, td {
+        border: 1px solid rgb(240, 236, 3);
+    }
+    h4.noinfo {
+      font-weight: bold;
+      color: rgb(216, 26, 26);
+    }
+    h4.teachername{
+      font-size: 40px;
+      margin-left: 2px;
+      margin-bottom: 0px;
+      margin-top: 0px;
+    }
+    h4 {
+      font-weight: normal;
+    }
+    
+
+    
+</style>
+
+{% block content %}
+  <h4>Your enroled courses:</h4>
+  <table>
+    <thead>
+      {% for head in colHeads %}
+        <th>{{head}}</th>
+      {% endfor %} 
+    </thead>
+    <tbody>
+      {% for tuple in table %}
+        <tr>
+          {% for attribute in tuple %}
+            <td>{{attribute}}</td>
+          {% endfor %} 
+        </tr>
+      {% endfor %} 
+    </tbody>
+  </table>
+{% endblock %}
+
+<section class="join_or_leave_course">
+  {% block join_or_leave_course %}{% endblock %}
+</section>
+
+<section class="all_courses">
+  {% block all_courses %}{% endblock %}
+</section>
+

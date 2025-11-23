@@ -1,0 +1,31 @@
+{% extends 'tableViewer.html' %}
+
+
+{% block all_courses %}
+  <h4>All courses:</h4>
+  <table>
+    <thead>
+      {% for head in colHeads2 %}
+        <th>{{head}}</th>
+      {% endfor %} 
+    </thead>
+    <tbody>
+      {% for tuple in table2 %}
+        <tr>
+          {% for attribute in tuple %}
+            <td>{{attribute}}</td>
+          {% endfor %} 
+        </tr>
+      {% endfor %} 
+    </tbody>
+  </table>
+{% endblock %}
+
+{% block join_or_leave_course %}
+  <h4>Alter your status on a course:</h4>
+    <form method="POST">
+        <label>Course_ID:</label>
+        <input type="text" name="course_id">
+        <button>Join/Leave</button>
+    </form>
+{% endblock %}

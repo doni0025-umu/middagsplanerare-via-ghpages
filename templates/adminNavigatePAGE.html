@@ -1,0 +1,26 @@
+<!doctype html>
+<title>School_info</title>
+ <!---<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> --->
+<nav>
+  <h2>Welcome to the admin view!</h2>
+  <ul>
+    <li><a href="/">Homepage</a>
+</ul>
+  <h3>Select what records to administrate:</h3>
+  <ul>
+      <li><a href="/admin-navigation/administrate-students">Students</a>
+      <li><a href="/admin-navigation/administrate-teachers">Teachers</a>
+      <li><a href="/admin-navigation/administrate-courses">Courses</a>
+
+  </ul>
+</nav>
+
+<!-- To the adminViewPAGE.html-->
+<section class="update_content">
+  {% block update_content %}{% endblock %}
+</section>
+
+<section class="table_content">
+  {% block table_content %}{% endblock %}
+</section>
+

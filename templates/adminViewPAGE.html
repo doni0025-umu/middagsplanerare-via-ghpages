@@ -1,0 +1,44 @@
+{% extends 'adminNavigatePAGE.html' %}
+
+{% block table_content %}
+  <h4>{{record_source}} records:</h4>
+  <table>
+    <thead>
+      {% for head in colHeads %}
+        <th>{{head}}</th>
+      {% endfor %} 
+    </thead>
+    <tbody>
+      {% for tuple in table %}
+        <tr>
+          {% for attribute in tuple %}
+            <td>{{attribute}}</td>
+          {% endfor %} 
+        </tr>
+      {% endfor %} 
+    </tbody>
+  </table>
+{% endblock %}
+
+{% block update_content %}
+  <h4>Add or Update a {{record_source}} record:</h4>
+  <form method="POST">
+  
+
+    {% for head in colHeads %}
+    
+  
+        <label>{{head}}:</label>
+        <input type="text" name="{{head}}">
+    {% endfor %} 
+
+    <button>Add/Update</button>
+  </form>
+  <h4>Remove a {{record_source}} record:</h4>
+  <form method="POST">
+    <label>{{record_source}}_ID:</label>
+    <input type="text" name="remove">
+
+    <button>Remove</button>
+  </form>
+{% endblock %}
